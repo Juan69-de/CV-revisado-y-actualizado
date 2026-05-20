@@ -1,0 +1,169 @@
+/* RESET Y BASE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo general */
+body {
+  font-family: 'Jost', sans-serif;
+  color: #1d1d1d;
+  line-height: 1.6;
+  animation: fondo-bauhaus 10s ease-in-out infinite alternate;
+  background-image: url(../img/Bauhaus_design.png);
+  background-size: 150%;
+  background-position: 0% 0%;
+  background-repeat: no-repeat;
+}
+
+/* Animación de fondo */
+@keyframes fondo-bauhaus {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 100% 100%;
+  }
+}
+
+/* Tipografía */
+h1, h2, h3, h4 {
+  font-weight: 700;
+  color: #aeaeae;
+  margin-bottom: 0.5em;
+  text-align: center;
+}
+
+h1 {
+  font-family: "Baumans", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2.2rem;
+  margin-top: 2rem;
+}
+
+h2 {
+  font-family: "Baumans", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.6rem;
+  margin-top: 1.5rem;
+}
+
+/* Estilo de citas */
+blockquote {
+  text-align: center;
+  font-style: italic;
+  margin: 1rem auto;
+  padding: 0.5rem 1rem;
+  max-width: 700px;
+  color: #333;
+  border-left: 4px solid #c00d0d;
+  border-right: 4px solid #c00d0d;
+}
+
+/* SECCIONES */
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+section {
+  flex: 1 1 45%;
+  min-width: 300px;
+  padding: 1rem;
+  border-bottom: 1px solid #999;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+p, li {
+  font-size: 1rem;
+  color: #222;
+}
+
+/* ENLACES */
+a {
+  color: #0b5091;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #083b6f;
+}
+
+/* ICONOS */
+.icono {
+  width: 5%; /* Tamaño adecuado */
+
+  vertical-align: middle; /* Alinea los iconos con el texto */
+  margin-right: 10px; /* Espacio entre el icono y el texto */
+}
+
+/* PIE DE PÁGINA */
+footer {
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  background-color: none;
+  color: #aeaeae;
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 600px) {
+  body {
+    padding: 0 1rem;
+  }
+  h1 {
+    font-size: 1.8rem;
+  }
+  h2 {
+    font-size: 1.3rem;
+  }
+  main {
+    flex-direction: column;
+    padding: 0.5rem;
+  }
+  section {
+    flex: 1 1 100%;
+    padding: 0.8rem;
+  }
+  blockquote {
+    font-size: 0.9rem;
+  }
+}
+
+/* Contenedor de dos columnas en pantallas grandes */
+.contenedor-dos-columnas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Estilo por defecto: una columna */
+.contenedor-dos-columnas section {
+  width: 100%;
+}
+
+/* En pantallas grandes: dos columnas */
+@media (min-width: 992px) {
+  .contenedor-dos-columnas section {
+    width: 48%;
+  }
+}
+
